@@ -3,5 +3,5 @@
 Select one of the commons libraries below to look at the Wiki for that library:
 
 * [Java Commons](https://github.com/mpfthprblmtq/commons/wiki/Java-Commons)
-* [React Commons](https://github.com/mpfthprblmtq/commons/wiki/React-Commons)
 * [Python Commons](https://github.com/mpfthprblmtq/commons/wiki/Python-Commons)
+* [React Commons](https://github.com/mpfthprblmtq/commons/wiki/React-Commons)
