@@ -4,7 +4,7 @@ A command line-based helper that takes user input and validates it based on a re
 
 You can use the `getInput()` function to get custom input with a regex verifier to make sure the user is inputting the correct values/options.  You will need to create an instance of the InputHelper so that you can use the InputStream and OutputStream to capture input.  Using the default `InputHelper` constructor will set the Input and Output streams to `System.in` and `System.out`, repectively.
 
-[InputHelper.getInput()](https://github.com/mpfthprblmtq/commons/blob/main/java-commons/src/main/java/com/mpfthprblmtq/commons/helpers/InputHelper.java#L59-L83)
+[`InputHelper.getInput()`](https://github.com/mpfthprblmtq/commons/blob/main/java-commons/src/main/java/com/mpfthprblmtq/commons/helpers/InputHelper.java#L59-L83)
 
 ```java
 public class Main {
@@ -73,7 +73,7 @@ There is also a method called `getYesNoInput()` that only takes in a query param
 
 Just like with the prior scenario, you will need to create an instance of `InputHelper` to use it.
 
-[InputHelper.getYesNoInput()](https://github.com/mpfthprblmtq/commons/blob/main/java-commons/src/main/java/com/mpfthprblmtq/commons/helpers/InputHelper.java#L91-L117)
+[`InputHelper.getYesNoInput()`](https://github.com/mpfthprblmtq/commons/blob/main/java-commons/src/main/java/com/mpfthprblmtq/commons/helpers/InputHelper.java#L91-L117)
 
 ```java
 public class Main {
