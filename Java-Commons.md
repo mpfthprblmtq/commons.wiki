@@ -6,14 +6,14 @@ This library contains all the JARs for Lombok, Jackson, and Mockito.  JUnit5.7.0
 
 Here's what's under the hood:
 
-* [Input Helper](https://github.com/mpfthprblmtq/commons/wiki/Input-Helper)  
-* [Logger](https://github.com/mpfthprblmtq/commons/wiki/Logger)
-* [Translation Library](https://github.com/mpfthprblmtq/commons/wiki/Translation-Library)
-* Utility Classes
-  * [Web Utilities](https://github.com/mpfthprblmtq/commons/wiki/Web-Utilities)
-  * [String Utilities](https://github.com/mpfthprblmtq/commons/wiki/String-Utilities)
-  * [Regex Utilities](https://github.com/mpfthprblmtq/commons/wiki/Regex-Utilities)
-  * [IO Utilities](https://github.com/mpfthprblmtq/commons/wiki/IO-Utilities)
-  * [File Utilities](https://github.com/mpfthprblmtq/commons/wiki/File-Utilities)
-  * [Date Utilities](https://github.com/mpfthprblmtq/commons/wiki/Date-Utilities)
-  * [Collection Utilities](https://github.com/mpfthprblmtq/commons/wiki/Collection-Utilities)
+- [Input Helper](https://github.com/mpfthprblmtq/commons/wiki/Input-Helper)  
+- [Logger](https://github.com/mpfthprblmtq/commons/wiki/Logger)
+- [Translation Library](https://github.com/mpfthprblmtq/commons/wiki/Translation-Library)
+- Utility Classes
+  - [Web Utilities](https://github.com/mpfthprblmtq/commons/wiki/Web-Utilities)
+  - [String Utilities](https://github.com/mpfthprblmtq/commons/wiki/String-Utilities)
+  - [Regex Utilities](https://github.com/mpfthprblmtq/commons/wiki/Regex-Utilities)
+  - [IO Utilities](https://github.com/mpfthprblmtq/commons/wiki/IO-Utilities)
+  - [File Utilities](https://github.com/mpfthprblmtq/commons/wiki/File-Utilities)
+  - [Date Utilities](https://github.com/mpfthprblmtq/commons/wiki/Date-Utilities)
+  - [Collection Utilities](https://github.com/mpfthprblmtq/commons/wiki/Collection-Utilities)
