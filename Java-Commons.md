@@ -38,14 +38,11 @@ public class MockTest {
 
 <br>
 
-## Contents
+# Contents
 
 Here's what's under the hood:
 
-### Helpers
-<details>
-  <summary markdown="span">Input Helper</summary>
-
+## Helpers
 
 A command line-based helper that takes user input and validates it based on a regex parameter.
 
@@ -72,12 +69,8 @@ public class Main {
 }
 
 ```
-</details>
 
-### Loggers
-<details>
-  <summary markdown="span">Logger</summary>
-
+## Logger
 
 A configurable logger that logs things to the console or to a file.  
 
@@ -113,12 +106,9 @@ The code above will result in log messages that look like this:
                  Exception Details:  Exception message
 ```
 
-</details>
+---
 
-### Objects
-<details>
-  <summary markdown="span">RequestProperties</summary>
-
+## Objects
 
 A builder class to create RequestProperties for use in an API call.
 
@@ -139,12 +129,8 @@ public class Main {
     }
 }
 ```
-</details> 
 
-
-<details>
-  <summary markdown="span">RequestURL</summary>
-
+---
 
 A builder class to create a URL object for use in an API call.
 
@@ -164,12 +150,8 @@ public class Main {
    }
 }
 ```
-</details> 
 
-### Utilities
-<details>
-  <summary markdown="span">CollectionUtils</summary>
-
+## Utilities
 
 A utility class that handles simple collection functions.
 
@@ -193,11 +175,8 @@ public class Main {
    }
 }
 ```
-</details>  
 
-<details>
-  <summary markdown="span">DateUtils</summary>
-
+---
 
 A utility class that handles the parsing of dates from strings and vice versa.  Currently, the only date formats I have in there are a simple date (MM-dd-yyyy) and a more complicated datetime (MM/dd/yyyy HH:mm:ss) mainly for logging.  But you can pass it your own SimpleDateFormat object and let the utility parse things for you.
 
@@ -231,11 +210,8 @@ public class Main {
     }
 }
 ```
-</details>  
 
-<details>
-  <summary markdown="span">FileUtils</summary>
-
+---
 
 A utility class that has some file based methods like listing all files in a directory, cleaning filenames, deleting folders, opening files, a "Show in Folder" function, a utility function to find the starting point in a group of files, and a fully customizable Swing JFileChooser.
 
@@ -255,11 +231,7 @@ public class Main {
 }
 ```
 
-</details>
-
-<details>
-  <summary markdown="span">RegexUtils</summary>
-
+---
 
 A utility class that handles searching and finding regex matches in given strings.
 
@@ -296,11 +268,8 @@ public class Main {
    }
 }
 ```
-</details>  
 
-<details>
-  <summary markdown="span">StringUtils</summary>
-
+---
 
 A utility class that has some basic null-safe String interpolation functions, like isEmpty, isNotEmpty, some number formatting methods, and a function to check if all elements in an array/list are the same.
 
@@ -318,11 +287,8 @@ public class Main {
     }
 }
 ```
-</details>
 
-<details>
-  <summary markdown="span">WebUtils</summary>
-
+---
 
 A utility class for opening web pages.  (That's currently all it has)
 
@@ -338,13 +304,10 @@ public class Main {
     }
 }
 ```
-</details>
 
-### Wrappers
+---
 
-<details>
-  <summary markdown="span">JsonWrapper</summary>
-
+## Wrappers
 
 A jackson utility for an ObjectMapper, with a builder pattern.  (Really just eliminates the Jackson import)
 
@@ -367,4 +330,3 @@ public class Main {
     }
 }
 ```
-</details>
