@@ -114,3 +114,37 @@ public class Main {
 ```
 
 Note the use of the static import of the `t` function.
+
+## Other Tips/Tricks
+
+### Retrieving supported Locales
+
+Both the static implementation and the object implementation provide a `getSupportedLocales()` method that returns the list of all Locales that the translation library currently supports, based on the files it was initialized with.  You can use this method to provide a list of supported Locales for the user to choose in your application.
+
+### Substitutions in Translations
+
+You are also able to use substitutions in your translations.  Add the `{}` characters anywhere you'd like to have a substitution in your translated string, then you can use an overloaded `t` method to pass in as many substitutions you need.  Take, for example, this german:
+
+```yaml
+dictionaryValues:
+  I_HAVE_BANANAS: Ich habe {} Bananen!
+```
+
+Then, when you want to use substitutions, you would call the `t` function like this:
+
+```java
+t("I_HAVE_BANANAS", 3);
+```
+
+This will result in the text "Ich habe 3 Bananen!" which translates to "I have 3 bananas!"
+
+### Best Practices
+
+It would be wise to store all of your translation keys in a file separate from everything else.  That way, if you need to make a change to any of your keys for some reason, you would only need to modify it in this one file, and the changes will reflect in your whole application.  For instance, you can have a file called `TranslationConstants.java` which might look something like this:
+
+```java
+public class TranslationConstants {
+    public static final String HELLO_WORLD = "HELLO_WORLD";
+    public static final String GOODBYE_WORLD = "GOODBYE_WORLD";
+}
+```
